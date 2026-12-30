@@ -1,0 +1,2948 @@
+		<Page
+			AbsorbsInput='false'
+			BackgroundColor='#FFFFFF'
+			Location='232,104'
+			MaximumSize='560,560'
+			MinimumSize='560,560'
+			Name='ShipReticle'
+			OpacityRelativeMin='1.00'
+			PackLocation='cfc,cfc'
+			PackSize='f,f'
+			ScrollExtent='560,560'
+			Size='560,560'
+		>
+			<Data
+				BoosterGauge='Gauges.BoosterGauge'
+				Name='CodeData'
+				Reticles='Reticles'
+				SpeedGauge='Gauges.SpeedGauge'
+				WeaponGauge='Gauges.WeaponGauge'
+			/>
+			<Page
+				AbsorbsInput='false'
+				Name='Weapons'
+				PackLocation='fff,nfn'
+				PackSize='a,a'
+				ScrollExtent='354,284'
+				Size='354,284'
+				Visible='false'
+			>
+				<Page
+					AbsorbsInput='false'
+					Location='325,220'
+					Name='weapon0'
+					ScrollExtent='56,50'
+					Size='56,50'
+				>
+					<Text
+						AbsorbsInput='false'
+						BackgroundScrolls='false'
+						Font='bold_12'
+						LocalText='100'
+						Location='31,0'
+						Name='text'
+						ScrollExtent='25,15'
+						Size='25,15'
+						TextAlignment='Right'
+						TextAlignmentVertical='Center'
+						TextColor='#00FFAF'
+					>100</Text>
+					<Image
+						AbsorbsInput='false'
+						Location='0,9'
+						Name='image'
+						ScrollExtent='45,41'
+						Size='45,41'
+						Style='/Styles.Reticles.style_default'
+					/>
+				</Page>
+			</Page>
+			<Page
+				AbsorbsInput='false'
+				BackgroundColor='#FFFFFF'
+				Location='180,180'
+				Name='Reticles'
+				OpacityRelativeMin='1.00'
+				PackLocation='cfc,cfc'
+				PackSize='p,p'
+				ScrollExtent='200,200'
+				Size='200,200'
+			>
+				<Image
+					AbsorbsInput='false'
+					GetsInput='false'
+					Location='68,68'
+					Name='reticle_0'
+					OnHide='parent.xr0.visible=false'
+					OnShow='parent.xr0.visible=true
+parent.parent.Gauges.BoosterGauge.arcs.gauge.ArcBegin=0.3145
+parent.parent.Gauges.BoosterGauge.arcs.gauge.ArcEnd=0.3755
+parent.parent.Gauges.BoosterGauge.arcs.foot.ArcEnd=0.3145
+parent.parent.Gauges.SpeedGauge.arcs.odcap.ArcBegin=0.6855
+parent.parent.Gauges.SpeedGauge.arcs.gauge.ArcBegin=0.3145
+parent.parent.Gauges.SpeedGauge.arcs.gauge.ArcEnd=0.6855
+parent.parent.Gauges.SpeedGauge.arcs.foot.ArcEnd=0.3145
+parent.parent.Gauges.WeaponGauge.arcs.odcap.ArcBegin=0.9445
+parent.parent.Gauges.WeaponGauge.arcs.gauge.ArcBegin=1.1855
+parent.parent.Gauges.WeaponGauge.arcs.gauge.ArcEnd=0.9445
+parent.parent.Gauges.WeaponGauge.arcs.foot.ArcEnd=1.1855
+parent.xr0.armR.ArcBegin=0.2495
+parent.xr0.armR.ArcEnd=0.2505
+parent.xr0.armR.SizeX=3992
+parent.xr0.armR.LocationX=0 - 1879
+parent.xr0.armL.ArcBegin=0.2495
+parent.xr0.armL.ArcEnd=0.2505
+parent.xr0.armL.SizeX=3992
+parent.xr0.armL.LocationX=0 - 1913
+parent.xr0.armU.ArcBegin=0.9995
+parent.xr0.armU.ArcEnd=1.0005
+parent.xr0.armU.SizeY=3992
+parent.xr0.armU.LocationY=0 - 1913
+parent.xr0.armD.ArcBegin=0.9995
+parent.xr0.armD.ArcEnd=1.0005
+parent.xr0.armD.SizeY=3992
+parent.xr0.armD.LocationY=0 - 1879
+parent.xr0.armFrameR.ArcBegin=0.2495
+parent.xr0.armFrameR.ArcEnd=0.2505
+parent.xr0.armFrameR.SizeX=4554
+parent.xr0.armFrameR.LocationX=0 - 2160
+parent.xr0.armFrameL.ArcBegin=0.2495
+parent.xr0.armFrameL.ArcEnd=0.2505
+parent.xr0.armFrameL.SizeX=4554
+parent.xr0.armFrameL.LocationX=0 - 2194
+parent.xr0.armFrameU.ArcBegin=0.9995
+parent.xr0.armFrameU.ArcEnd=1.0005
+parent.xr0.armFrameU.SizeY=4554
+parent.xr0.armFrameU.LocationY=0 - 2194
+parent.xr0.armFrameD.ArcBegin=0.9995
+parent.xr0.armFrameD.ArcEnd=1.0005
+parent.xr0.armFrameD.SizeY=4554
+parent.xr0.armFrameD.LocationY=0 - 2160'
+					OpacityRelativeMin='0.50'
+					PackLocation='cfc,cfc'
+					PackSize='p,p'
+					ScrollExtent='64,64'
+					Size='64,64'
+					Visible='false'
+				/>
+				<Image
+					AbsorbsInput='false'
+					GetsInput='false'
+					Location='68,68'
+					Name='reticle_1'
+					OnHide='parent.xr1.visible=false'
+					OnShow='parent.xr1.visible=true
+parent.parent.Gauges.BoosterGauge.arcs.gauge.ArcBegin=0.3145
+parent.parent.Gauges.BoosterGauge.arcs.gauge.ArcEnd=0.3755
+parent.parent.Gauges.BoosterGauge.arcs.foot.ArcEnd=0.3145
+parent.parent.Gauges.SpeedGauge.arcs.odcap.ArcBegin=0.6855
+parent.parent.Gauges.SpeedGauge.arcs.gauge.ArcBegin=0.3145
+parent.parent.Gauges.SpeedGauge.arcs.gauge.ArcEnd=0.6855
+parent.parent.Gauges.SpeedGauge.arcs.foot.ArcEnd=0.3145
+parent.parent.Gauges.WeaponGauge.arcs.odcap.ArcBegin=0.9445
+parent.parent.Gauges.WeaponGauge.arcs.gauge.ArcBegin=1.1855
+parent.parent.Gauges.WeaponGauge.arcs.gauge.ArcEnd=0.9445
+parent.parent.Gauges.WeaponGauge.arcs.foot.ArcEnd=1.1855
+parent.xr1.armR.ArcBegin=0.2495
+parent.xr1.armR.ArcEnd=0.2505
+parent.xr1.armR.SizeX=5192
+parent.xr1.armR.LocationX=0 - 2466
+parent.xr1.armL.ArcBegin=0.2495
+parent.xr1.armL.ArcEnd=0.2505
+parent.xr1.armL.SizeX=5192
+parent.xr1.armL.LocationX=0 - 2526
+parent.xr1.armU.ArcBegin=0.9995
+parent.xr1.armU.ArcEnd=1.0005
+parent.xr1.armU.SizeY=5192
+parent.xr1.armU.LocationY=0 - 2526
+parent.xr1.armD.ArcBegin=0.9995
+parent.xr1.armD.ArcEnd=1.0005
+parent.xr1.armD.SizeY=5192
+parent.xr1.armD.LocationY=0 - 2466
+parent.xr1.armFrameR.ArcBegin=0.2495
+parent.xr1.armFrameR.ArcEnd=0.2505
+parent.xr1.armFrameR.SizeX=6092
+parent.xr1.armFrameR.LocationX=0 - 2916
+parent.xr1.armFrameL.ArcBegin=0.2495
+parent.xr1.armFrameL.ArcEnd=0.2505
+parent.xr1.armFrameL.SizeX=6092
+parent.xr1.armFrameL.LocationX=0 - 2976
+parent.xr1.armFrameU.ArcBegin=0.9995
+parent.xr1.armFrameU.ArcEnd=1.0005
+parent.xr1.armFrameU.SizeY=6092
+parent.xr1.armFrameU.LocationY=0 - 2976
+parent.xr1.armFrameD.ArcBegin=0.9995
+parent.xr1.armFrameD.ArcEnd=1.0005
+parent.xr1.armFrameD.SizeY=6092
+parent.xr1.armFrameD.LocationY=0 - 2916'
+					OpacityRelativeMin='0.50'
+					PackLocation='cfc,cfc'
+					PackSize='p,p'
+					ScrollExtent='64,64'
+					Size='64,64'
+					Visible='false'
+				/>
+				<Image
+					AbsorbsInput='false'
+					BackgroundColor='#FFFFFF'
+					BackgroundOpacity='1.00'
+					Color='#4AFE16'
+					Location='64,64'
+					Name='reticle_2'
+					OnShow='parent.xr2.visible=true
+parent.parent.Gauges.BoosterGauge.arcs.gauge.ArcBegin=0.3145
+parent.parent.Gauges.BoosterGauge.arcs.gauge.ArcEnd=0.3755
+parent.parent.Gauges.BoosterGauge.arcs.foot.ArcEnd=0.3145
+parent.parent.Gauges.SpeedGauge.arcs.odcap.ArcBegin=0.6855
+parent.parent.Gauges.SpeedGauge.arcs.gauge.ArcBegin=0.3145
+parent.parent.Gauges.SpeedGauge.arcs.gauge.ArcEnd=0.6855
+parent.parent.Gauges.SpeedGauge.arcs.foot.ArcEnd=0.3145
+parent.parent.Gauges.WeaponGauge.arcs.odcap.ArcBegin=0.9445
+parent.parent.Gauges.WeaponGauge.arcs.gauge.ArcBegin=1.1855
+parent.parent.Gauges.WeaponGauge.arcs.gauge.ArcEnd=0.9445
+parent.parent.Gauges.WeaponGauge.arcs.foot.ArcEnd=1.1855
+parent.xr2.arm0.e.ArcBegin=0.2495
+parent.xr2.arm0.e.ArcEnd=0.2505
+parent.xr2.arm0.e.SizeX=5226
+parent.xr2.arm0.e.LocationX=0 - 2473
+parent.xr2.arm1.e.ArcBegin=0.2495
+parent.xr2.arm1.e.ArcEnd=0.2505
+parent.xr2.arm1.e.SizeX=5294
+parent.xr2.arm1.e.LocationX=0 - 2507
+parent.xr2.arm2.e.ArcBegin=0.2495
+parent.xr2.arm2.e.ArcEnd=0.2505
+parent.xr2.arm2.e.SizeX=5226
+parent.xr2.arm2.e.LocationX=0 - 2473
+parent.xr2.arm3.e.ArcBegin=0.2495
+parent.xr2.arm3.e.ArcEnd=0.2505
+parent.xr2.arm3.e.SizeX=5294
+parent.xr2.arm3.e.LocationX=0 - 2507'
+					OnHide='parent.xr2.visible=false'
+					OpacityRelativeMin='0.50'
+					PackLocation='cfc,cfc'
+					PackSize='p,p'
+					RStyleDefault='/Styles.space.reticles.j.rs_default'
+					ScrollExtent='72,72'
+					Size='72,72'
+					SourceRect='0,0,1024,1024'
+					Visible='false'
+				/>
+				<Image
+					AbsorbsInput='false'
+					GetsInput='false'
+					Location='68,68'
+					Name='reticle_3'
+					OnHide='parent.xr3.visible=false'
+					OnShow='parent.xr3.visible=true
+parent.parent.Gauges.BoosterGauge.arcs.gauge.ArcBegin=0.3145
+parent.parent.Gauges.BoosterGauge.arcs.gauge.ArcEnd=0.3755
+parent.parent.Gauges.BoosterGauge.arcs.foot.ArcEnd=0.3145
+parent.parent.Gauges.SpeedGauge.arcs.odcap.ArcBegin=0.6855
+parent.parent.Gauges.SpeedGauge.arcs.gauge.ArcBegin=0.3145
+parent.parent.Gauges.SpeedGauge.arcs.gauge.ArcEnd=0.6855
+parent.parent.Gauges.SpeedGauge.arcs.foot.ArcEnd=0.3145
+parent.parent.Gauges.WeaponGauge.arcs.odcap.ArcBegin=0.9445
+parent.parent.Gauges.WeaponGauge.arcs.gauge.ArcBegin=1.1855
+parent.parent.Gauges.WeaponGauge.arcs.gauge.ArcEnd=0.9445
+parent.parent.Gauges.WeaponGauge.arcs.foot.ArcEnd=1.1855
+parent.xr3.armR.ArcBegin=0.2495
+parent.xr3.armR.ArcEnd=0.2505
+parent.xr3.armR.SizeX=5110
+parent.xr3.armR.LocationX=0 - 2430
+parent.xr3.armL.ArcBegin=0.2495
+parent.xr3.armL.ArcEnd=0.2505
+parent.xr3.armL.SizeX=5110
+parent.xr3.armL.LocationX=0 - 2480
+parent.xr3.armFrameR.ArcBegin=0.2495
+parent.xr3.armFrameR.ArcEnd=0.2505
+parent.xr3.armFrameR.SizeX=5670
+parent.xr3.armFrameR.LocationX=0 - 2710
+parent.xr3.armFrameL.ArcBegin=0.2495
+parent.xr3.armFrameL.ArcEnd=0.2505
+parent.xr3.armFrameL.SizeX=5670
+parent.xr3.armFrameL.LocationX=0 - 2760'
+					OpacityRelativeMin='0.50'
+					PackLocation='cfc,cfc'
+					PackSize='p,p'
+					ScrollExtent='64,64'
+					Size='64,64'
+					Visible='false'
+				/>
+				<Image
+					AbsorbsInput='false'
+					GetsInput='false'
+					Location='68,68'
+					Name='reticle_4'
+					OnHide='parent.xr4.visible=false'
+					OnShow='parent.xr4.visible=true
+parent.parent.Gauges.BoosterGauge.arcs.gauge.ArcBegin=0.3145
+parent.parent.Gauges.BoosterGauge.arcs.gauge.ArcEnd=0.3755
+parent.parent.Gauges.BoosterGauge.arcs.foot.ArcEnd=0.3145
+parent.parent.Gauges.SpeedGauge.arcs.odcap.ArcBegin=0.6855
+parent.parent.Gauges.SpeedGauge.arcs.gauge.ArcBegin=0.3145
+parent.parent.Gauges.SpeedGauge.arcs.gauge.ArcEnd=0.6855
+parent.parent.Gauges.SpeedGauge.arcs.foot.ArcEnd=0.3145
+parent.parent.Gauges.WeaponGauge.arcs.odcap.ArcBegin=0.9445
+parent.parent.Gauges.WeaponGauge.arcs.gauge.ArcBegin=1.1855
+parent.parent.Gauges.WeaponGauge.arcs.gauge.ArcEnd=0.9445
+parent.parent.Gauges.WeaponGauge.arcs.foot.ArcEnd=1.1855
+parent.xr4.armR.ArcBegin=0.2495
+parent.xr4.armR.ArcEnd=0.2505
+parent.xr4.armR.SizeX=5110
+parent.xr4.armR.LocationX=0 - 2430
+parent.xr4.armL.ArcBegin=0.2495
+parent.xr4.armL.ArcEnd=0.2505
+parent.xr4.armL.SizeX=5110
+parent.xr4.armL.LocationX=0 - 2480
+parent.xr4.armD.ArcBegin=0.9995
+parent.xr4.armD.ArcEnd=1.0005
+parent.xr4.armD.SizeY=5110
+parent.xr4.armD.LocationY=0 - 2430
+parent.xr4.armFrameR.ArcBegin=0.2495
+parent.xr4.armFrameR.ArcEnd=0.2505
+parent.xr4.armFrameR.SizeX=5670
+parent.xr4.armFrameR.LocationX=0 - 2710
+parent.xr4.armFrameL.ArcBegin=0.2495
+parent.xr4.armFrameL.ArcEnd=0.2505
+parent.xr4.armFrameL.SizeX=5670
+parent.xr4.armFrameL.LocationX=0 - 2760
+parent.xr4.armFrameD.ArcBegin=0.9995
+parent.xr4.armFrameD.ArcEnd=1.0005
+parent.xr4.armFrameD.SizeY=5670
+parent.xr4.armFrameD.LocationY=0 - 2710'
+					OpacityRelativeMin='0.50'
+					PackLocation='cfc,cfc'
+					PackSize='p,p'
+					ScrollExtent='64,64'
+					Size='64,64'
+					Visible='false'
+				/>
+				<Image
+					AbsorbsInput='false'
+					GetsInput='false'
+					Location='68,68'
+					Name='reticle_5'
+					OnHide='parent.xr5.visible=false'
+					OnShow='parent.xr5.visible=true
+parent.parent.Gauges.BoosterGauge.arcs.gauge.ArcBegin=0.3145
+parent.parent.Gauges.BoosterGauge.arcs.gauge.ArcEnd=0.3755
+parent.parent.Gauges.BoosterGauge.arcs.foot.ArcEnd=0.3145
+parent.parent.Gauges.SpeedGauge.arcs.odcap.ArcBegin=0.6855
+parent.parent.Gauges.SpeedGauge.arcs.gauge.ArcBegin=0.3145
+parent.parent.Gauges.SpeedGauge.arcs.gauge.ArcEnd=0.6855
+parent.parent.Gauges.SpeedGauge.arcs.foot.ArcEnd=0.3145
+parent.parent.Gauges.WeaponGauge.arcs.odcap.ArcBegin=0.9445
+parent.parent.Gauges.WeaponGauge.arcs.gauge.ArcBegin=1.1855
+parent.parent.Gauges.WeaponGauge.arcs.gauge.ArcEnd=0.9445
+parent.parent.Gauges.WeaponGauge.arcs.foot.ArcEnd=1.1855
+parent.xr5.armR.ArcBegin=0.2495
+parent.xr5.armR.ArcEnd=0.2505
+parent.xr5.armR.SizeX=5110
+parent.xr5.armR.LocationX=0 - 2430
+parent.xr5.armL.ArcBegin=0.2495
+parent.xr5.armL.ArcEnd=0.2505
+parent.xr5.armL.SizeX=5110
+parent.xr5.armL.LocationX=0 - 2480
+parent.xr5.armU.ArcBegin=0.9995
+parent.xr5.armU.ArcEnd=1.0005
+parent.xr5.armU.SizeY=5110
+parent.xr5.armU.LocationY=0 - 2480
+parent.xr5.armD.ArcBegin=0.9995
+parent.xr5.armD.ArcEnd=1.0005
+parent.xr5.armD.SizeY=5110
+parent.xr5.armD.LocationY=0 - 2430
+parent.xr5.armFrameR.ArcBegin=0.2495
+parent.xr5.armFrameR.ArcEnd=0.2505
+parent.xr5.armFrameR.SizeX=5670
+parent.xr5.armFrameR.LocationX=0 - 2710
+parent.xr5.armFrameL.ArcBegin=0.2495
+parent.xr5.armFrameL.ArcEnd=0.2505
+parent.xr5.armFrameL.SizeX=5670
+parent.xr5.armFrameL.LocationX=0 - 2760
+parent.xr5.armFrameU.ArcBegin=0.9995
+parent.xr5.armFrameU.ArcEnd=1.0005
+parent.xr5.armFrameU.SizeY=5670
+parent.xr5.armFrameU.LocationY=0 - 2760
+parent.xr5.armFrameD.ArcBegin=0.9995
+parent.xr5.armFrameD.ArcEnd=1.0005
+parent.xr5.armFrameD.SizeY=5670
+parent.xr5.armFrameD.LocationY=0 - 2710'
+					OpacityRelativeMin='0.50'
+					PackLocation='cfc,cfc'
+					PackSize='p,p'
+					ScrollExtent='64,64'
+					Size='64,64'
+					Visible='false'
+				/>
+				<Image
+					AbsorbsInput='false'
+					GetsInput='false'
+					Location='68,68'
+					Name='reticle_6'
+					OnHide='parent.xr6.visible=false'
+					OnShow='parent.xr6.visible=true
+parent.parent.Gauges.BoosterGauge.arcs.gauge.ArcBegin=0.3145
+parent.parent.Gauges.BoosterGauge.arcs.gauge.ArcEnd=0.3755
+parent.parent.Gauges.BoosterGauge.arcs.foot.ArcEnd=0.3145
+parent.parent.Gauges.SpeedGauge.arcs.odcap.ArcBegin=0.6855
+parent.parent.Gauges.SpeedGauge.arcs.gauge.ArcBegin=0.3145
+parent.parent.Gauges.SpeedGauge.arcs.gauge.ArcEnd=0.6855
+parent.parent.Gauges.SpeedGauge.arcs.foot.ArcEnd=0.3145
+parent.parent.Gauges.WeaponGauge.arcs.odcap.ArcBegin=0.9445
+parent.parent.Gauges.WeaponGauge.arcs.gauge.ArcBegin=1.1855
+parent.parent.Gauges.WeaponGauge.arcs.gauge.ArcEnd=0.9445
+parent.parent.Gauges.WeaponGauge.arcs.foot.ArcEnd=1.1855'
+					OpacityRelativeMin='0.50'
+					PackLocation='cfc,cfc'
+					PackSize='p,p'
+					ScrollExtent='64,64'
+					Size='64,64'
+					Visible='false'
+				/>
+				<Page
+					AbsorbsInput='false'
+					GetsInput='false'
+					Location='0,0'
+					Name='xr0'
+					PackLocation='cfc,cfc'
+					Rotation='0.125'
+					ScrollExtent='200,200'
+					Size='200,200'
+					Visible='false'
+				>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.23'
+						ArcEnd='0.27'
+						CircleSegments='12'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='66,96'
+						Name='armR'
+						ScrollExtent='102,5'
+						Size='102,5'
+						Thickness='1.56'
+						ThicknessOuter='0.41'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.23'
+						ArcEnd='0.27'
+						CircleSegments='12'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='32,96'
+						Name='armL'
+						ScrollExtent='102,5'
+						Size='102,5'
+						Thickness='1.56'
+						ThicknessOuter='0.41'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='-0.02'
+						ArcEnd='0.02'
+						CircleSegments='12'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='96,32'
+						Name='armU'
+						ScrollExtent='5,102'
+						Size='5,102'
+						Thickness='1.56'
+						ThicknessOuter='0.41'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='-0.02'
+						ArcEnd='0.02'
+						CircleSegments='12'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='96,66'
+						Name='armD'
+						ScrollExtent='5,102'
+						Size='5,102'
+						Thickness='1.56'
+						ThicknessOuter='0.41'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.00'
+						ArcEnd='1.00'
+						CircleSegments='32'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='97,97'
+						Name='dot'
+						ScrollExtent='6,6'
+						Size='6,6'
+						Thickness='3.00'
+						ThicknessOuter='1.50'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.23'
+						ArcEnd='0.27'
+						CircleSegments='12'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='58,94'
+						Name='armFrameR'
+						Opacity='0.90'
+						ScrollExtent='118,8'
+						Size='118,8'
+						Thickness='3.43'
+						ThicknessOuter='0.54'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.23'
+						ArcEnd='0.27'
+						CircleSegments='12'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='24,94'
+						Name='armFrameL'
+						Opacity='0.90'
+						ScrollExtent='118,8'
+						Size='118,8'
+						Thickness='3.43'
+						ThicknessOuter='0.54'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='-0.02'
+						ArcEnd='0.02'
+						CircleSegments='12'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='94,24'
+						Name='armFrameU'
+						Opacity='0.90'
+						ScrollExtent='8,118'
+						Size='8,118'
+						Thickness='3.43'
+						ThicknessOuter='0.54'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='-0.02'
+						ArcEnd='0.02'
+						CircleSegments='12'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='94,58'
+						Name='armFrameD'
+						Opacity='0.90'
+						ScrollExtent='8,118'
+						Size='8,118'
+						Thickness='3.43'
+						ThicknessOuter='0.54'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.00'
+						ArcEnd='1.00'
+						CircleSegments='32'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='96,96'
+						Name='dotFrame'
+						Opacity='0.90'
+						ScrollExtent='8,8'
+						Size='8,8'
+						Thickness='4.00'
+						ThicknessOuter='1.37'
+					/>
+				</Page>
+				<Page
+					AbsorbsInput='false'
+					GetsInput='false'
+					Location='0,0'
+					Name='xr1'
+					PackLocation='cfc,cfc'
+					Rotation='0.125'
+					ScrollExtent='200,200'
+					Size='200,200'
+					Visible='false'
+				>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.23'
+						ArcEnd='0.27'
+						CircleSegments='48'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='62,91'
+						Name='armR'
+						ScrollExtent='136,12'
+						Size='136,12'
+						Thickness='4.2000'
+						ThicknessOuter='1.8000'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.23'
+						ArcEnd='0.27'
+						CircleSegments='48'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='2,91'
+						Name='armL'
+						ScrollExtent='136,12'
+						Size='136,12'
+						Thickness='4.2000'
+						ThicknessOuter='1.8000'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='-0.02'
+						ArcEnd='0.02'
+						CircleSegments='48'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='91,2'
+						Name='armU'
+						ScrollExtent='12,136'
+						Size='12,136'
+						Thickness='4.2000'
+						ThicknessOuter='1.8000'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='-0.02'
+						ArcEnd='0.02'
+						CircleSegments='48'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='91,62'
+						Name='armD'
+						ScrollExtent='12,136'
+						Size='12,136'
+						Thickness='4.2000'
+						ThicknessOuter='1.8000'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.00'
+						ArcEnd='1.00'
+						CircleSegments='32'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='97,97'
+						Name='dot'
+						ScrollExtent='6,6'
+						Size='6,6'
+						Thickness='3.0000'
+						ThicknessOuter='1.5000'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.22'
+						ArcEnd='0.28'
+						CircleSegments='48'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						InnerRadiusOpacity='0.90'
+						Location='75,88'
+						Name='armFrameR'
+						Opacity='0.90'
+						Opacity='0.90'
+						ScrollExtent='110,16'
+						Size='110,16'
+						Thickness='6.3331'
+						ThicknessOuter='1.6669'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.22'
+						ArcEnd='0.28'
+						CircleSegments='48'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						InnerRadiusOpacity='0.90'
+						Location='15,88'
+						Name='armFrameL'
+						Opacity='0.90'
+						Opacity='0.90'
+						ScrollExtent='110,16'
+						Size='110,16'
+						Thickness='6.3331'
+						ThicknessOuter='1.6669'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='-0.03'
+						ArcEnd='0.03'
+						CircleSegments='48'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						InnerRadiusOpacity='0.90'
+						Location='88,15'
+						Name='armFrameU'
+						Opacity='0.90'
+						Opacity='0.90'
+						ScrollExtent='16,110'
+						Size='16,110'
+						Thickness='6.3331'
+						ThicknessOuter='1.6669'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='-0.03'
+						ArcEnd='0.03'
+						CircleSegments='48'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						InnerRadiusOpacity='0.90'
+						Location='88,75'
+						Name='armFrameD'
+						Opacity='0.90'
+						Opacity='0.90'
+						ScrollExtent='16,110'
+						Size='16,110'
+						Thickness='6.3331'
+						ThicknessOuter='1.6669'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.00'
+						ArcEnd='1.00'
+						CircleSegments='32'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						InnerRadiusOpacity='0.90'
+						Location='96,96'
+						Name='dotFrame'
+						Opacity='0.90'
+						Opacity='0.90'
+						ScrollExtent='8,8'
+						Size='8,8'
+						Thickness='4.0000'
+						ThicknessOuter='1.3669'
+					/>
+				</Page>
+				<Page
+					AbsorbsInput='false'
+					GetsInput='false'
+					Location='0,0'
+					Name='xr2'
+					PackLocation='cfc,cfc'
+					ScrollExtent='200,200'
+					Size='200,200'
+					Visible='false'
+				>
+					<Page
+						AbsorbsInput='false'
+						GetsInput='false'
+						Location='0,0'
+						Name='arm0'
+						PackLocation='cfc,cfc'
+						Rotation='0.125'
+						ScrollExtent='200,200'
+						Size='200,200'
+					>
+						<Ellipse
+							AbsorbsInput='false'
+							ArcBegin='0.22'
+							ArcEnd='0.28'
+							CircleSegments='12'
+							Color='#4FA9C2'
+							GetsInput='false'
+							InnerRadiusColor='#4FA9C2'
+							InnerRadiusOpacity='0.90'
+							Location='94,92'
+							Name='e'
+							Opacity='0.90'
+							ScrollExtent='92,10'
+							Size='92,10'
+							Thickness='4.09'
+							ThicknessOuter='0.37'
+						/>
+					</Page>
+					<Page
+						AbsorbsInput='false'
+						GetsInput='false'
+						Location='0,0'
+						Name='arm1'
+						PackLocation='cfc,cfc'
+						Rotation='0.375'
+						ScrollExtent='200,200'
+						Size='200,200'
+					>
+						<Ellipse
+							AbsorbsInput='false'
+							ArcBegin='0.22'
+							ArcEnd='0.28'
+							CircleSegments='12'
+							Color='#4FA9C2'
+							GetsInput='false'
+							InnerRadiusColor='#4FA9C2'
+							InnerRadiusOpacity='0.90'
+							Location='93,92'
+							Name='e'
+							Opacity='0.90'
+							ScrollExtent='94,11'
+							Size='94,11'
+							Thickness='4.53'
+							ThicknessOuter='0.81'
+						/>
+					</Page>
+					<Page
+						AbsorbsInput='false'
+						GetsInput='false'
+						Location='0,0'
+						Name='arm2'
+						PackLocation='cfc,cfc'
+						Rotation='0.625'
+						ScrollExtent='200,200'
+						Size='200,200'
+					>
+						<Ellipse
+							AbsorbsInput='false'
+							ArcBegin='0.22'
+							ArcEnd='0.28'
+							CircleSegments='12'
+							Color='#4FA9C2'
+							GetsInput='false'
+							InnerRadiusColor='#4FA9C2'
+							InnerRadiusOpacity='0.90'
+							Location='94,92'
+							Name='e'
+							Opacity='0.90'
+							ScrollExtent='92,10'
+							Size='92,10'
+							Thickness='4.09'
+							ThicknessOuter='0.37'
+						/>
+					</Page>
+					<Page
+						AbsorbsInput='false'
+						GetsInput='false'
+						Location='0,0'
+						Name='arm3'
+						PackLocation='cfc,cfc'
+						Rotation='0.875'
+						ScrollExtent='200,200'
+						Size='200,200'
+					>
+						<Ellipse
+							AbsorbsInput='false'
+							ArcBegin='0.22'
+							ArcEnd='0.28'
+							CircleSegments='12'
+							Color='#4FA9C2'
+							GetsInput='false'
+							InnerRadiusColor='#4FA9C2'
+							InnerRadiusOpacity='0.90'
+							Location='93,92'
+							Name='e'
+							Opacity='0.90'
+							ScrollExtent='94,11'
+							Size='94,11'
+							Thickness='4.53'
+							ThicknessOuter='0.81'
+						/>
+					</Page>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.00'
+						ArcEnd='1.00'
+						CircleSegments='32'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='96,96'
+						Name='dotEdge'
+						Opacity='0.90'
+						ScrollExtent='9,8'
+						Size='9,8'
+						Thickness='4.00'
+						ThicknessOuter='0.20'
+					/>
+				</Page>
+				<Page
+					AbsorbsInput='false'
+					GetsInput='false'
+					Location='0,0'
+					Name='xr3'
+					PackLocation='cfc,cfc'
+					ScrollExtent='200,200'
+					Size='200,200'
+					Visible='false'
+				>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.23'
+						ArcEnd='0.27'
+						CircleSegments='12'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='60,96'
+						Name='armR'
+						ScrollExtent='130,5'
+						Size='130,5'
+						Thickness='1.56'
+						ThicknessOuter='0.41'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.23'
+						ArcEnd='0.27'
+						CircleSegments='12'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='10,96'
+						Name='armL'
+						ScrollExtent='130,5'
+						Size='130,5'
+						Thickness='1.56'
+						ThicknessOuter='0.41'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.00'
+						ArcEnd='1.00'
+						CircleSegments='32'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='97,97'
+						Name='dot'
+						ScrollExtent='6,6'
+						Size='6,6'
+						Thickness='3.00'
+						ThicknessOuter='1.50'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.23'
+						ArcEnd='0.27'
+						CircleSegments='12'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='52,94'
+						Name='armFrameR'
+						Opacity='0.90'
+						ScrollExtent='146,8'
+						Size='146,8'
+						Thickness='3.43'
+						ThicknessOuter='0.54'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.23'
+						ArcEnd='0.27'
+						CircleSegments='12'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='2,94'
+						Name='armFrameL'
+						Opacity='0.90'
+						ScrollExtent='146,8'
+						Size='146,8'
+						Thickness='3.43'
+						ThicknessOuter='0.54'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.00'
+						ArcEnd='1.00'
+						CircleSegments='32'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='96,96'
+						Name='dotFrame'
+						Opacity='0.90'
+						ScrollExtent='8,8'
+						Size='8,8'
+						Thickness='4.00'
+						ThicknessOuter='1.37'
+					/>
+				</Page>
+				<Page
+					AbsorbsInput='false'
+					GetsInput='false'
+					Location='0,0'
+					Name='xr4'
+					PackLocation='cfc,cfc'
+					ScrollExtent='200,200'
+					Size='200,200'
+					Visible='false'
+				>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.23'
+						ArcEnd='0.27'
+						CircleSegments='12'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='60,96'
+						Name='armR'
+						ScrollExtent='130,5'
+						Size='130,5'
+						Thickness='1.56'
+						ThicknessOuter='0.41'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.23'
+						ArcEnd='0.27'
+						CircleSegments='12'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='10,96'
+						Name='armL'
+						ScrollExtent='130,5'
+						Size='130,5'
+						Thickness='1.56'
+						ThicknessOuter='0.41'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='-0.02'
+						ArcEnd='0.02'
+						CircleSegments='12'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='96,60'
+						Name='armD'
+						ScrollExtent='5,130'
+						Size='5,130'
+						Thickness='1.56'
+						ThicknessOuter='0.41'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.00'
+						ArcEnd='1.00'
+						CircleSegments='32'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='97,97'
+						Name='dot'
+						ScrollExtent='6,6'
+						Size='6,6'
+						Thickness='3.00'
+						ThicknessOuter='1.50'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.23'
+						ArcEnd='0.27'
+						CircleSegments='12'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='52,94'
+						Name='armFrameR'
+						Opacity='0.90'
+						ScrollExtent='146,8'
+						Size='146,8'
+						Thickness='3.43'
+						ThicknessOuter='0.54'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.23'
+						ArcEnd='0.27'
+						CircleSegments='12'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='2,94'
+						Name='armFrameL'
+						Opacity='0.90'
+						ScrollExtent='146,8'
+						Size='146,8'
+						Thickness='3.43'
+						ThicknessOuter='0.54'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='-0.02'
+						ArcEnd='0.02'
+						CircleSegments='12'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='94,52'
+						Name='armFrameD'
+						Opacity='0.90'
+						ScrollExtent='8,146'
+						Size='8,146'
+						Thickness='3.43'
+						ThicknessOuter='0.54'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.00'
+						ArcEnd='1.00'
+						CircleSegments='32'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='96,96'
+						Name='dotFrame'
+						Opacity='0.90'
+						ScrollExtent='8,8'
+						Size='8,8'
+						Thickness='4.00'
+						ThicknessOuter='1.37'
+					/>
+				</Page>
+				<Page
+					AbsorbsInput='false'
+					GetsInput='false'
+					Location='0,0'
+					Name='xr5'
+					PackLocation='cfc,cfc'
+					ScrollExtent='200,200'
+					Size='200,200'
+					Visible='false'
+				>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.23'
+						ArcEnd='0.27'
+						CircleSegments='12'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='60,96'
+						Name='armR'
+						ScrollExtent='130,5'
+						Size='130,5'
+						Thickness='1.56'
+						ThicknessOuter='0.41'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.23'
+						ArcEnd='0.27'
+						CircleSegments='12'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='10,96'
+						Name='armL'
+						ScrollExtent='130,5'
+						Size='130,5'
+						Thickness='1.56'
+						ThicknessOuter='0.41'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='-0.02'
+						ArcEnd='0.02'
+						CircleSegments='12'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='96,10'
+						Name='armU'
+						ScrollExtent='5,130'
+						Size='5,130'
+						Thickness='1.56'
+						ThicknessOuter='0.41'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='-0.02'
+						ArcEnd='0.02'
+						CircleSegments='12'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='96,60'
+						Name='armD'
+						ScrollExtent='5,130'
+						Size='5,130'
+						Thickness='1.56'
+						ThicknessOuter='0.41'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.00'
+						ArcEnd='1.00'
+						CircleSegments='32'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='97,97'
+						Name='dot'
+						ScrollExtent='6,6'
+						Size='6,6'
+						Thickness='3.00'
+						ThicknessOuter='1.50'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.23'
+						ArcEnd='0.27'
+						CircleSegments='12'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='52,94'
+						Name='armFrameR'
+						Opacity='0.90'
+						ScrollExtent='146,8'
+						Size='146,8'
+						Thickness='3.43'
+						ThicknessOuter='0.54'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.23'
+						ArcEnd='0.27'
+						CircleSegments='12'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='2,94'
+						Name='armFrameL'
+						Opacity='0.90'
+						ScrollExtent='146,8'
+						Size='146,8'
+						Thickness='3.43'
+						ThicknessOuter='0.54'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='-0.02'
+						ArcEnd='0.02'
+						CircleSegments='12'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='94,2'
+						Name='armFrameU'
+						Opacity='0.90'
+						ScrollExtent='8,146'
+						Size='8,146'
+						Thickness='3.43'
+						ThicknessOuter='0.54'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='-0.02'
+						ArcEnd='0.02'
+						CircleSegments='12'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='94,52'
+						Name='armFrameD'
+						Opacity='0.90'
+						ScrollExtent='8,146'
+						Size='8,146'
+						Thickness='3.43'
+						ThicknessOuter='0.54'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.00'
+						ArcEnd='1.00'
+						CircleSegments='32'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='96,96'
+						Name='dotFrame'
+						Opacity='0.90'
+						ScrollExtent='8,8'
+						Size='8,8'
+						Thickness='4.00'
+						ThicknessOuter='1.37'
+					/>
+				</Page>
+				<Page
+					AbsorbsInput='false'
+					GetsInput='false'
+					Location='0,0'
+					Name='xr6'
+					PackLocation='cfc,cfc'
+					ScrollExtent='200,200'
+					Size='200,200'
+					Visible='false'
+				>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.04'
+						ArcEnd='0.21'
+						CircleSegments='144'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='56,56'
+						Name='arc0'
+						ScrollExtent='88,88'
+						Size='88,88'
+						Thickness='1.57'
+						ThicknessOuter='0.43'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.29'
+						ArcEnd='0.46'
+						CircleSegments='144'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='56,56'
+						Name='arc1'
+						ScrollExtent='88,88'
+						Size='88,88'
+						Thickness='1.57'
+						ThicknessOuter='0.43'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.54'
+						ArcEnd='0.71'
+						CircleSegments='144'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='56,56'
+						Name='arc2'
+						ScrollExtent='88,88'
+						Size='88,88'
+						Thickness='1.57'
+						ThicknessOuter='0.43'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.79'
+						ArcEnd='0.96'
+						CircleSegments='144'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='56,56'
+						Name='arc3'
+						ScrollExtent='88,88'
+						Size='88,88'
+						Thickness='1.57'
+						ThicknessOuter='0.43'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.00'
+						ArcEnd='1.00'
+						CircleSegments='32'
+						Color='#FFFFFF'
+						GetsInput='false'
+						InnerRadiusColor='#FFFFFF'
+						Location='97,97'
+						Name='dot'
+						ScrollExtent='6,6'
+						Size='6,6'
+						Thickness='3.00'
+						ThicknessOuter='1.50'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.04'
+						ArcEnd='0.21'
+						CircleSegments='144'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='55,55'
+						Name='arcFrameOut0'
+						Opacity='0.90'
+						ScrollExtent='90,90'
+						Size='90,90'
+						Thickness='1.63'
+						ThicknessOuter='0.57'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.04'
+						ArcEnd='0.21'
+						CircleSegments='144'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='57,57'
+						Name='arcFrameIn0'
+						Opacity='0.90'
+						ScrollExtent='86,86'
+						Size='86,86'
+						Thickness='1.43'
+						ThicknessOuter='0.37'
+					/>
+					<Page
+						AbsorbsInput='false'
+						GetsInput='false'
+						Location='0,0'
+						Name='arcCap0a'
+						PackLocation='cfc,cfc'
+						Rotation='0.04'
+						ScrollExtent='200,200'
+						Size='200,200'
+					>
+						<Ellipse
+							AbsorbsInput='false'
+							ArcBegin='0.22'
+							ArcEnd='0.28'
+							CircleSegments='12'
+							Color='#4FA9C2'
+							GetsInput='false'
+							InnerRadiusColor='#4FA9C2'
+							InnerRadiusOpacity='0.90'
+							Location='134,96'
+							Name='arcCap0aStrip'
+							Opacity='0.90'
+							ScrollExtent='18,5'
+							Size='18,5'
+							Thickness='1.85'
+							ThicknessOuter='0.97'
+						/>
+					</Page>
+					<Page
+						AbsorbsInput='false'
+						GetsInput='false'
+						Location='0,0'
+						Name='arcCap0b'
+						PackLocation='cfc,cfc'
+						Rotation='0.21'
+						ScrollExtent='200,200'
+						Size='200,200'
+					>
+						<Ellipse
+							AbsorbsInput='false'
+							ArcBegin='0.22'
+							ArcEnd='0.28'
+							CircleSegments='12'
+							Color='#4FA9C2'
+							GetsInput='false'
+							InnerRadiusColor='#4FA9C2'
+							InnerRadiusOpacity='0.90'
+							Location='135,98'
+							Name='arcCap0bStrip'
+							Opacity='0.90'
+							ScrollExtent='16,3'
+							Size='16,3'
+							Thickness='0.99'
+							ThicknessOuter='0.12'
+						/>
+					</Page>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.29'
+						ArcEnd='0.46'
+						CircleSegments='144'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='55,55'
+						Name='arcFrameOut1'
+						Opacity='0.90'
+						ScrollExtent='90,90'
+						Size='90,90'
+						Thickness='1.63'
+						ThicknessOuter='0.57'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.29'
+						ArcEnd='0.46'
+						CircleSegments='144'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='57,57'
+						Name='arcFrameIn1'
+						Opacity='0.90'
+						ScrollExtent='86,86'
+						Size='86,86'
+						Thickness='1.43'
+						ThicknessOuter='0.37'
+					/>
+					<Page
+						AbsorbsInput='false'
+						GetsInput='false'
+						Location='0,0'
+						Name='arcCap1a'
+						PackLocation='cfc,cfc'
+						Rotation='0.29'
+						ScrollExtent='200,200'
+						Size='200,200'
+					>
+						<Ellipse
+							AbsorbsInput='false'
+							ArcBegin='0.22'
+							ArcEnd='0.28'
+							CircleSegments='12'
+							Color='#4FA9C2'
+							GetsInput='false'
+							InnerRadiusColor='#4FA9C2'
+							InnerRadiusOpacity='0.90'
+							Location='134,96'
+							Name='arcCap1aStrip'
+							Opacity='0.90'
+							ScrollExtent='18,5'
+							Size='18,5'
+							Thickness='1.85'
+							ThicknessOuter='0.97'
+						/>
+					</Page>
+					<Page
+						AbsorbsInput='false'
+						GetsInput='false'
+						Location='0,0'
+						Name='arcCap1b'
+						PackLocation='cfc,cfc'
+						Rotation='0.46'
+						ScrollExtent='200,200'
+						Size='200,200'
+					>
+						<Ellipse
+							AbsorbsInput='false'
+							ArcBegin='0.22'
+							ArcEnd='0.28'
+							CircleSegments='12'
+							Color='#4FA9C2'
+							GetsInput='false'
+							InnerRadiusColor='#4FA9C2'
+							InnerRadiusOpacity='0.90'
+							Location='135,98'
+							Name='arcCap1bStrip'
+							Opacity='0.90'
+							ScrollExtent='16,3'
+							Size='16,3'
+							Thickness='0.99'
+							ThicknessOuter='0.12'
+						/>
+					</Page>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.54'
+						ArcEnd='0.71'
+						CircleSegments='144'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='55,55'
+						Name='arcFrameOut2'
+						Opacity='0.90'
+						ScrollExtent='90,90'
+						Size='90,90'
+						Thickness='1.63'
+						ThicknessOuter='0.57'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.54'
+						ArcEnd='0.71'
+						CircleSegments='144'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='57,57'
+						Name='arcFrameIn2'
+						Opacity='0.90'
+						ScrollExtent='86,86'
+						Size='86,86'
+						Thickness='1.43'
+						ThicknessOuter='0.37'
+					/>
+					<Page
+						AbsorbsInput='false'
+						GetsInput='false'
+						Location='0,0'
+						Name='arcCap2a'
+						PackLocation='cfc,cfc'
+						Rotation='0.54'
+						ScrollExtent='200,200'
+						Size='200,200'
+					>
+						<Ellipse
+							AbsorbsInput='false'
+							ArcBegin='0.22'
+							ArcEnd='0.28'
+							CircleSegments='12'
+							Color='#4FA9C2'
+							GetsInput='false'
+							InnerRadiusColor='#4FA9C2'
+							InnerRadiusOpacity='0.90'
+							Location='134,96'
+							Name='arcCap2aStrip'
+							Opacity='0.90'
+							ScrollExtent='18,5'
+							Size='18,5'
+							Thickness='1.85'
+							ThicknessOuter='0.97'
+						/>
+					</Page>
+					<Page
+						AbsorbsInput='false'
+						GetsInput='false'
+						Location='0,0'
+						Name='arcCap2b'
+						PackLocation='cfc,cfc'
+						Rotation='0.71'
+						ScrollExtent='200,200'
+						Size='200,200'
+					>
+						<Ellipse
+							AbsorbsInput='false'
+							ArcBegin='0.22'
+							ArcEnd='0.28'
+							CircleSegments='12'
+							Color='#4FA9C2'
+							GetsInput='false'
+							InnerRadiusColor='#4FA9C2'
+							InnerRadiusOpacity='0.90'
+							Location='135,98'
+							Name='arcCap2bStrip'
+							Opacity='0.90'
+							ScrollExtent='16,3'
+							Size='16,3'
+							Thickness='0.99'
+							ThicknessOuter='0.12'
+						/>
+					</Page>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.79'
+						ArcEnd='0.96'
+						CircleSegments='144'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='55,55'
+						Name='arcFrameOut3'
+						Opacity='0.90'
+						ScrollExtent='90,90'
+						Size='90,90'
+						Thickness='1.63'
+						ThicknessOuter='0.57'
+					/>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.79'
+						ArcEnd='0.96'
+						CircleSegments='144'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='57,57'
+						Name='arcFrameIn3'
+						Opacity='0.90'
+						ScrollExtent='86,86'
+						Size='86,86'
+						Thickness='1.43'
+						ThicknessOuter='0.37'
+					/>
+					<Page
+						AbsorbsInput='false'
+						GetsInput='false'
+						Location='0,0'
+						Name='arcCap3a'
+						PackLocation='cfc,cfc'
+						Rotation='0.79'
+						ScrollExtent='200,200'
+						Size='200,200'
+					>
+						<Ellipse
+							AbsorbsInput='false'
+							ArcBegin='0.22'
+							ArcEnd='0.28'
+							CircleSegments='12'
+							Color='#4FA9C2'
+							GetsInput='false'
+							InnerRadiusColor='#4FA9C2'
+							InnerRadiusOpacity='0.90'
+							Location='134,96'
+							Name='arcCap3aStrip'
+							Opacity='0.90'
+							ScrollExtent='18,5'
+							Size='18,5'
+							Thickness='1.85'
+							ThicknessOuter='0.97'
+						/>
+					</Page>
+					<Page
+						AbsorbsInput='false'
+						GetsInput='false'
+						Location='0,0'
+						Name='arcCap3b'
+						PackLocation='cfc,cfc'
+						Rotation='0.96'
+						ScrollExtent='200,200'
+						Size='200,200'
+					>
+						<Ellipse
+							AbsorbsInput='false'
+							ArcBegin='0.22'
+							ArcEnd='0.28'
+							CircleSegments='12'
+							Color='#4FA9C2'
+							GetsInput='false'
+							InnerRadiusColor='#4FA9C2'
+							InnerRadiusOpacity='0.90'
+							Location='135,98'
+							Name='arcCap3bStrip'
+							Opacity='0.90'
+							ScrollExtent='16,3'
+							Size='16,3'
+							Thickness='0.99'
+							ThicknessOuter='0.12'
+						/>
+					</Page>
+					<Ellipse
+						AbsorbsInput='false'
+						ArcBegin='0.00'
+						ArcEnd='1.00'
+						CircleSegments='32'
+						Color='#4FA9C2'
+						GetsInput='false'
+						InnerRadiusColor='#4FA9C2'
+						InnerRadiusOpacity='0.90'
+						Location='96,96'
+						Name='dotFrame'
+						Opacity='0.90'
+						ScrollExtent='8,8'
+						Size='8,8'
+						Thickness='4.00'
+						ThicknessOuter='1.37'
+					/>
+				</Page>
+			</Page>
+			<Page
+				BackgroundColor='#FFFFFF'
+				GetsInput='false'
+				Location='172,175'
+				Name='center'
+				Opacity='0.60'
+				PackLocation='cfc,cfc'
+				PackSize='f,f'
+				RStyleDefault='/Styles.space.reticles.c.rs_default'
+				ScrollExtent='217,211'
+				Selectable='true'
+				Size='217,211'
+				Visible='false'
+			>
+				<Image
+					Color='#1CFFFF'
+					Location='178,65'
+					Name='backglow'
+					PackLocation='fff,fff'
+					PackSize='p,p'
+					PalColor='line1'
+					ScrollExtent='24,97'
+					Size='24,97'
+					SourceRect='292,193,244,296'
+					SourceResource='ui_shader_add:ui_space_hud'
+				/>
+				<Image
+					Color='#1CFFFF'
+					Location='144,58'
+					Name='rightglow'
+					PackLocation='fff,fff'
+					PackSize='p,p'
+					PalColor='line1'
+					ScrollExtent='62,129'
+					Size='62,129'
+					SourceRect='511,204,449,322'
+					SourceResource='ui_shader_add:ui_space_hud'
+				/>
+				<Image
+					Color='#00D6FB'
+					Location='144,58'
+					Name='rightglow'
+					Opacity='0.60'
+					PackLocation='fff,fff'
+					PackSize='p,p'
+					PalColor='back1'
+					ScrollExtent='62,129'
+					Size='62,129'
+					SourceRect='511,204,449,322'
+					SourceResource='ui_space_hud'
+				/>
+				<Image
+					Color='#00D6FB'
+					Location='144,58'
+					Name='rightglow'
+					Opacity='0.60'
+					PackLocation='fff,fff'
+					PackSize='p,p'
+					PalColor='back1'
+					ScrollExtent='62,129'
+					Size='62,129'
+					SourceRect='511,204,449,322'
+					SourceResource='ui_shader_add:ui_space_hud'
+				/>
+				<Image
+					Color='#1CFFFF'
+					Location='13,28'
+					Name='backglow'
+					Opacity='0.60'
+					PackLocation='nfn,fff'
+					PackSize='p,p'
+					PalColor='line1'
+					ScrollExtent='43,157'
+					Size='43,157'
+					SourceRect='209,15,252,144'
+					SourceResource='ui_shader_add:ui_space_hud'
+				/>
+				<Image
+					Color='#1CFFFF'
+					Location='12,20'
+					Name='leftglow'
+					PackLocation='nfn,fff'
+					PackSize='p,p'
+					PalColor='line1'
+					ScrollExtent='71,172'
+					Size='71,172'
+					SourceRect='446,42,510,198'
+					SourceResource='ui_shader_add:ui_space_hud'
+				/>
+				<Image
+					Color='#00D6FB'
+					Location='12,20'
+					Name='leftglow'
+					Opacity='0.60'
+					PackLocation='nfn,fff'
+					PackSize='p,p'
+					PalColor='back1'
+					ScrollExtent='71,172'
+					Size='71,172'
+					SourceRect='446,42,510,198'
+					SourceResource='ui_space_hud'
+				/>
+				<Image
+					Color='#00D6FB'
+					Location='12,20'
+					Name='leftglow'
+					Opacity='0.60'
+					PackLocation='nfn,fff'
+					PackSize='p,p'
+					PalColor='back1'
+					ScrollExtent='71,172'
+					Size='71,172'
+					SourceRect='446,42,510,198'
+					SourceResource='ui_shader_add:ui_space_hud'
+					Visible='false'
+				/>
+			</Page>
+				<Page
+					AbsorbsInput='false'
+					GetsInput='false'
+					Location='0,0'
+					Name='Gauges'
+					OpacityRelativeMin='0.80'
+					PackLocation='cfc,cfc'
+					PackSize='f,f'
+					ScrollExtent='560,560'
+					Size='560,560'
+				>
+					<Page
+						AbsorbsInput='false'
+						GetsInput='false'
+						Location='0,0'
+						Name='BoosterGauge'
+						PackLocation='cfc,cfc'
+						PackSize='a,a'
+						ScrollExtent='560,560'
+						Size='560,560'
+					>
+						<Data
+							ArcGauge='arcs.gauge'
+							ArcGaugeOverdrive='arcs.overdrive'
+							ArcTick='arcs.tick'
+							Name='CodeData'
+							Text='text'
+						/>
+						<Text
+							AbsorbsInput='false'
+							DropShadowDepth='1,1'
+							Font='bold_13'
+							GetsInput='false'
+							Location='154,356'
+							Name='text'
+							ScrollExtent='56,16'
+							Size='56,16'
+							TextAlignment='Right'
+							TextColor='#5BFE16'
+						/>
+						<Page
+							AbsorbsInput='false'
+							GetsInput='false'
+							Location='0,0'
+							Name='arcs'
+							PackLocation='cfc,cfc'
+							PackSize='a,a'
+							ScrollExtent='560,560'
+							Size='560,560'
+						>
+							<Ellipse
+								AbsorbsInput='false'
+								ArcBegin='0.31'
+								ArcEnd='0.33'
+								CircleSegments='48'
+								Color='#FFFFFF'
+								GetsInput='false'
+								InnerRadiusColor='#FFFFFF'
+								Location='174,174'
+								Name='tick'
+								ScrollExtent='212,212'
+								Size='212,212'
+								SourceResource='_grk_ui_holo_arcs_boost_tick'
+								Thickness='16.36'
+								ThicknessOuter='0.36'
+								Visible='false'
+							/>
+							<Image
+								AbsorbsInput='false'
+								Color='#FFFFFF'
+								GetsInput='false'
+								Location='237,364'
+								Name='footend'
+								ScrollExtent='16,16'
+								Size='16,16'
+								SourceRect='426,134,454,162'
+								SourceResource='_grk_ui_holo_arcs'
+							/>
+							<Ellipse
+								AbsorbsInput='false'
+								ArcBegin='0.31'
+								ArcEnd='0.38'
+								CircleSegments='144'
+								Color='#FFFFFF'
+								GetsInput='false'
+								InnerRadiusColor='#FFFFFF'
+								InnerRadiusOpacity='0.00'
+								Location='172,172'
+								Name='overdrive'
+								Opacity='0.00'
+								ScrollExtent='216,216'
+								Size='216,216'
+								SourceResource='_grk_ui_holo_arcs_boost'
+								Thickness='19.86'
+								ThicknessOuter='0.86'
+								Visible='false'
+							/>
+							<Ellipse
+								AbsorbsInput='false'
+								ArcBegin='0.31'
+								ArcEnd='0.38'
+								CircleSegments='144'
+								Color='#FFFFFF'
+								GetsInput='false'
+								InnerRadiusColor='#FFFFFF'
+								Location='172,172'
+								Name='gauge'
+								ScrollExtent='216,216'
+								Size='216,216'
+								SourceResource='_grk_ui_holo_arcs_boost'
+								Thickness='19.86'
+								ThicknessOuter='0.86'
+							/>
+							<Ellipse
+								AbsorbsInput='false'
+								ArcBegin='0.31'
+								ArcEnd='0.32'
+								CircleSegments='144'
+								Color='#FFFFFF'
+								GetsInput='false'
+								InnerRadiusColor='#FFFFFF'
+								Location='172,172'
+								Name='foot'
+								ScrollExtent='216,216'
+								Size='216,216'
+								SourceResource='_grk_ui_holo_arcs_boost'
+								Thickness='19.86'
+								ThicknessOuter='0.86'
+							/>
+							<Image
+								AbsorbsInput='false'
+								Color='#FFFFFF'
+								GetsInput='false'
+								Location='193,336'
+								Name='plate'
+								ScrollExtent='64,52'
+								Size='64,52'
+								SourceRect='0,352,112,443'
+								SourceResource='_grk_ui_holo_arcs'
+							/>
+						</Page>
+					</Page>
+					<Page
+						AbsorbsInput='false'
+						GetsInput='false'
+						Location='0,0'
+						Name='SpeedGauge'
+						PackLocation='cfc,cfc'
+						PackSize='a,a'
+						ScrollExtent='560,560'
+						Size='560,560'
+					>
+						<Data
+							ArcGauge='arcs.gauge'
+							ArcGaugeOverdrive='arcs.overdrive'
+							ArcTick='arcs.tick'
+							Name='CodeData'
+							Text='text'
+						/>
+						<Text
+							AbsorbsInput='false'
+							DropShadowDepth='1,1'
+							Font='bold_13'
+							GetsInput='false'
+							Location='252,356'
+							Name='text'
+							ScrollExtent='56,16'
+							Size='56,16'
+							TextAlignment='Center'
+							TextColor='#12CFFF'
+						/>
+									<Page
+										AbsorbsInput='false'
+										GetsInput='false'
+										Location='0,0'
+										Name='arcs'
+										PackLocation='cfc,cfc'
+										PackSize='a,a'
+										ScrollExtent='560,560'
+										Size='560,560'
+									>
+										<Ellipse
+											AbsorbsInput='false'
+											ArcBegin='0.31'
+											ArcEnd='0.33'
+											CircleSegments='48'
+											Color='#FFFFFF'
+											GetsInput='false'
+											InnerRadiusColor='#FFFFFF'
+											Location='185,185'
+											Name='tick'
+											ScrollExtent='190,190'
+											Size='190,190'
+											SourceResource='_grk_ui_holo_arcs_speed_tick'
+											Thickness='16.00'
+											ThicknessOuter='0.00'
+											Visible='false'
+										/>
+										<Image
+											AbsorbsInput='false'
+											Color='#FFFFFF'
+											GetsInput='false'
+											Location='181,180'
+											Name='cover'
+											ScrollExtent='80,200'
+											Size='80,200'
+											SourceRect='142,0,282,350'
+											SourceResource='_grk_ui_holo_arcs'
+										/>
+										<Image
+											AbsorbsInput='false'
+											Color='#FFFFFF'
+											GetsInput='false'
+											Location='241,188'
+											Name='odend'
+											ScrollExtent='16,20'
+											Size='16,20'
+											SourceRect='426,37,454,72'
+											SourceResource='_grk_ui_holo_arcs'
+											Visible='false'
+										/>
+										<Image
+											AbsorbsInput='false'
+											Color='#FFFFFF'
+											GetsInput='false'
+											Location='241,352'
+											Name='footend'
+											ScrollExtent='16,20'
+											Size='16,20'
+											SourceRect='426,0,454,35'
+											SourceResource='_grk_ui_holo_arcs'
+										/>
+										<Ellipse
+											AbsorbsInput='false'
+											ArcBegin='0.31'
+											ArcEnd='0.69'
+											CircleSegments='144'
+											Color='#FFFFFF'
+											GetsInput='false'
+											InnerRadiusColor='#FFFFFF'
+											Location='182,182'
+											Name='overdrive'
+											OnHide='parent.odcap.visible=false
+parent.odend.visible=false'
+											OnShow='parent.odcap.visible=true
+parent.odend.visible=true'
+											ScrollExtent='196,196'
+											Size='196,196'
+											SourceResource='_grk_ui_holo_arcs_speed_over'
+											Thickness='21.50'
+											ThicknessOuter='0.50'
+											Visible='false'
+										/>
+										<Ellipse
+											AbsorbsInput='false'
+											ArcBegin='0.68'
+											ArcEnd='0.69'
+											CircleSegments='144'
+											Color='#FFFFFF'
+											GetsInput='false'
+											InnerRadiusColor='#FFFFFF'
+											Location='182,182'
+											Name='odcap'
+											ScrollExtent='196,196'
+											Size='196,196'
+											SourceResource='_grk_ui_holo_arcs_speed_over'
+											Thickness='21.50'
+											ThicknessOuter='0.50'
+											Visible='false'
+										/>
+										<Ellipse
+											AbsorbsInput='false'
+											ArcBegin='0.31'
+											ArcEnd='0.69'
+											CircleSegments='144'
+											Color='#FFFFFF'
+											GetsInput='false'
+											InnerRadiusColor='#FFFFFF'
+											Location='182,182'
+											Name='gauge'
+											Rotation='0.00'
+											ScrollExtent='196,196'
+											Size='196,196'
+											SourceResource='_grk_ui_holo_arcs_speed'
+											Thickness='21.50'
+											ThicknessOuter='0.50'
+										/>
+										<Page
+											AbsorbsInput='false'
+											GetsInput='false'
+											Location='0,0'
+											Name='turn'
+											PackLocation='cfc,cfc'
+											Rotation='0.00'
+											ScrollExtent='560,560'
+											Size='560,560'
+											Visible='false'
+										>
+											<Ellipse
+												AbsorbsInput='false'
+												ArcBegin='0.32'
+												ArcEnd='0.69'
+												CircleSegments='144'
+												Color='#FFFFFF'
+												GetsInput='false'
+												InnerRadiusColor='#FFFFFF'
+												Location='182,182'
+												Name='fill'
+												ScrollExtent='196,196'
+												Size='196,196'
+												SourceResource='_grk_ui_holo_arcs_speed'
+												Thickness='21.50'
+												ThicknessOuter='0.50'
+											/>
+										</Page>
+										<Ellipse
+											AbsorbsInput='false'
+											ArcBegin='0.31'
+											ArcEnd='0.32'
+											CircleSegments='144'
+											Color='#FFFFFF'
+											GetsInput='false'
+											InnerRadiusColor='#FFFFFF'
+											Location='182,182'
+											Name='foot'
+											ScrollExtent='196,196'
+											Size='196,196'
+											SourceResource='_grk_ui_holo_arcs_speed'
+											Thickness='21.50'
+											ThicknessOuter='0.50'
+										/>
+										<Image
+											AbsorbsInput='false'
+											Color='#FFFFFF'
+											GetsInput='false'
+											Location='181,180'
+											Name='plate'
+											ScrollExtent='80,200'
+											Size='80,200'
+											SourceRect='0,0,140,350'
+											SourceResource='_grk_ui_holo_arcs'
+										/>
+										<Page
+											AbsorbsInput='false'
+											GetsInput='false'
+											Location='176,176'
+											Name='tic'
+											PackLocation='nfn,nfn'
+											ScrollExtent='8,8'
+											Size='8,8'
+										>
+											<Page
+												AbsorbsInput='false'
+												GetsInput='false'
+												Location='0,0'
+												Name='run'
+												OnSizeChanged='SizeX=3
+parent.flip.visible=true
+parent.flip.visible=false
+parent.v.SizeX=parent.parent.parent.text.LocalText
+parent.n.SizeX=parent.parent.tick.ArcBegin * 1000
+parent.m.SizeX=parent.parent.tick.ArcEnd * 1000
+parent.n.SizeX=parent.n.SizeX + parent.m.SizeX
+parent.n.SizeX=parent.n.SizeX - 629
+parent.eq.SizeX=parent.eq.SizeX + 1
+parent.ch.SizeX=0
+parent.v.SizeX != parent.last.SizeX ? parent.ch.SizeX=1
+parent.ch.SizeX == 1 && parent.v.SizeX == parent.prev.SizeX ? parent.ch.SizeX=2
+parent.ch.SizeX \> 0 ? parent.prev.SizeX=parent.last.SizeX
+parent.ch.SizeX == 1 ? parent.gap.SizeX=parent.eq.SizeX
+parent.ch.SizeX == 2 ? parent.gap.SizeX=30
+parent.ch.SizeX == 1 || parent.n.SizeX != parent.was.SizeX ? parent.eq.SizeX=0
+parent.ok.SizeX=0
+parent.parent.overdrive.visible != true && parent.n.SizeX \> 148 && parent.v.SizeX \> 20 ? parent.ok.SizeX=1
+parent.eq.SizeX \< parent.gap.SizeX * 3 + 6 ? parent.ok.SizeX=0
+parent.new.SizeX \> 0 && parent.v.SizeX != parent.last.SizeX ? parent.full.SizeX=0
+parent.v.SizeX != parent.last.SizeX ? parent.new.SizeX=0
+parent.parent.overdrive.visible != true && parent.v.SizeX * 100 \> parent.full.SizeX * 115 ? parent.full.SizeX=0
+parent.parent.overdrive.visible == true && parent.full.SizeX \> parent.v.SizeX ? parent.full.SizeX=0
+parent.n.SizeX \< 15 && parent.v.SizeX \> parent.last.SizeX ? parent.full.SizeX=0
+parent.n.SizeX \< 15 && parent.v.SizeX \> 20 && parent.eq.SizeX \> parent.gap.SizeX * 3 + 5 ? parent.full.SizeX=0
+parent.full.SizeX == 0 ? parent.goal.SizeX=0
+parent.last.SizeX=parent.v.SizeX
+parent.was.SizeX=parent.n.SizeX
+parent.reg.Thickness=parent.v.SizeX * 742
+parent.want.SizeX=parent.reg.Thickness / parent.n.SizeX
+parent.parent.tick.ArcBegin \> 0.67 ? parent.want.SizeX=parent.v.SizeX
+parent.reg.Thickness=parent.reg.Thickness / parent.goal.SizeX
+parent.reg.Thickness \> parent.n.SizeX - 6 && parent.reg.Thickness \< parent.n.SizeX + 6 && parent.parent.tick.ArcBegin \< 0.68 ? parent.want.SizeX=parent.goal.SizeX
+parent.parent.tick.ArcBegin \> 0.67 && parent.reg.Thickness \> 739 && parent.v.SizeX \< parent.goal.SizeX ? parent.want.SizeX=parent.goal.SizeX
+parent.ok.SizeX == 1 && parent.goal.SizeX == 0 ? parent.full.SizeX=parent.want.SizeX
+parent.ok.SizeX == 1 ? parent.goal.SizeX=parent.want.SizeX
+parent.ok.SizeX == 1 && parent.full.SizeX \> parent.goal.SizeX * 1.3 ? parent.full.SizeX=parent.goal.SizeX * 1.3
+parent.m.SizeX=0
+parent.full.SizeX \> parent.goal.SizeX ? parent.m.SizeX=parent.full.SizeX - parent.goal.SizeX
+parent.m.SizeX=parent.m.SizeX * 0.25
+parent.full.SizeX \> parent.goal.SizeX ? parent.full.SizeX=parent.full.SizeX - parent.m.SizeX
+parent.full.SizeX \> parent.goal.SizeX ? parent.full.SizeX=parent.full.SizeX - 1
+parent.m.SizeX=0
+parent.goal.SizeX \> parent.full.SizeX ? parent.m.SizeX=parent.goal.SizeX - parent.full.SizeX
+parent.m.SizeX=parent.m.SizeX * 0.25
+parent.goal.SizeX \> parent.full.SizeX ? parent.full.SizeX=parent.full.SizeX + parent.m.SizeX
+parent.goal.SizeX \> parent.full.SizeX ? parent.full.SizeX=parent.full.SizeX + 1
+parent.reg.Thickness=parent.v.SizeX * 371
+parent.x.SizeX=parent.reg.Thickness / parent.full.SizeX
+parent.x.SizeX \> 371 ? parent.x.SizeX=371
+parent.on.SizeX=0
+parent.full.SizeX \> 0 && parent.parent.overdrive.visible != true && parent.x.SizeX \> 16 ? parent.on.SizeX=1
+parent.x.SizeX=parent.x.SizeX + 315
+parent.c.SizeX=parent.x.SizeX * 0.1
+parent.m.SizeX=parent.c.SizeX * 10
+parent.d.SizeX=parent.x.SizeX - parent.m.SizeX
+parent.parent.gauge.visible=parent.on.SizeX != 1
+parent.parent.turn.visible=parent.on.SizeX == 1
+parent.parent.turn.fill.ArcEnd=parent.c.SizeX * 0.01
+parent.parent.gauge.Rotation=0.000
+parent.parent.tick.ArcBegin \< 0.32 && parent.parent.overdrive.visible != true ? parent.parent.gauge.Rotation=0.001
+parent.on.SizeX != 1 ? parent.parent.foot.ArcEnd=0.3145
+parent.on.SizeX != 1 && parent.parent.tick.ArcBegin \< 0.32 && parent.parent.overdrive.visible != true ? parent.parent.foot.ArcEnd=0.3155
+parent.d.SizeX == 0 ? parent.parent.turn.Rotation=0.000
+parent.on.SizeX == 1 && parent.d.SizeX == 0 ? parent.parent.foot.ArcEnd=0.320
+parent.d.SizeX == 1 ? parent.parent.turn.Rotation=0.001
+parent.on.SizeX == 1 && parent.d.SizeX == 1 ? parent.parent.foot.ArcEnd=0.321
+parent.d.SizeX == 2 ? parent.parent.turn.Rotation=0.002
+parent.on.SizeX == 1 && parent.d.SizeX == 2 ? parent.parent.foot.ArcEnd=0.322
+parent.d.SizeX == 3 ? parent.parent.turn.Rotation=0.003
+parent.on.SizeX == 1 && parent.d.SizeX == 3 ? parent.parent.foot.ArcEnd=0.323
+parent.d.SizeX == 4 ? parent.parent.turn.Rotation=0.004
+parent.on.SizeX == 1 && parent.d.SizeX == 4 ? parent.parent.foot.ArcEnd=0.324
+parent.d.SizeX == 5 ? parent.parent.turn.Rotation=0.005
+parent.on.SizeX == 1 && parent.d.SizeX == 5 ? parent.parent.foot.ArcEnd=0.325
+parent.d.SizeX == 6 ? parent.parent.turn.Rotation=0.006
+parent.on.SizeX == 1 && parent.d.SizeX == 6 ? parent.parent.foot.ArcEnd=0.326
+parent.d.SizeX == 7 ? parent.parent.turn.Rotation=0.007
+parent.on.SizeX == 1 && parent.d.SizeX == 7 ? parent.parent.foot.ArcEnd=0.327
+parent.d.SizeX == 8 ? parent.parent.turn.Rotation=0.008
+parent.on.SizeX == 1 && parent.d.SizeX == 8 ? parent.parent.foot.ArcEnd=0.328
+parent.d.SizeX == 9 ? parent.parent.turn.Rotation=0.009
+parent.on.SizeX == 1 && parent.d.SizeX == 9 ? parent.parent.foot.ArcEnd=0.329'
+												PackLocation='nfn,nfn'
+												PackSize='1,f'
+												ScrollExtent='3,3'
+												Size='3,3'
+											/>
+											<Page
+												AbsorbsInput='false'
+												GetsInput='false'
+												Location='0,0'
+												Name='flip'
+												PackLocation='nfn,nfn'
+												ScrollExtent='3,3'
+												Size='3,3'
+												Visible='false'
+											/>
+											<Page
+												AbsorbsInput='false'
+												GetsInput='false'
+												Location='0,0'
+												Name='v'
+												PackLocation='nfn,nfn'
+												ScrollExtent='0,3'
+												Size='0,3'
+												Visible='false'
+											/>
+											<Page
+												AbsorbsInput='false'
+												GetsInput='false'
+												Location='0,0'
+												Name='last'
+												PackLocation='nfn,nfn'
+												ScrollExtent='0,3'
+												Size='0,3'
+												Visible='false'
+											/>
+											<Page
+												AbsorbsInput='false'
+												GetsInput='false'
+												Location='0,0'
+												Name='prev'
+												PackLocation='nfn,nfn'
+												ScrollExtent='0,3'
+												Size='0,3'
+												Visible='false'
+											/>
+											<Page
+												AbsorbsInput='false'
+												GetsInput='false'
+												Location='0,0'
+												Name='n'
+												PackLocation='nfn,nfn'
+												ScrollExtent='0,3'
+												Size='0,3'
+												Visible='false'
+											/>
+											<Page
+												AbsorbsInput='false'
+												GetsInput='false'
+												Location='0,0'
+												Name='was'
+												PackLocation='nfn,nfn'
+												ScrollExtent='0,3'
+												Size='0,3'
+												Visible='false'
+											/>
+											<Page
+												AbsorbsInput='false'
+												GetsInput='false'
+												Location='0,0'
+												Name='m'
+												PackLocation='nfn,nfn'
+												ScrollExtent='0,3'
+												Size='0,3'
+												Visible='false'
+											/>
+											<Page
+												AbsorbsInput='false'
+												GetsInput='false'
+												Location='0,0'
+												MaximumSize='120,16384'
+												Name='eq'
+												PackLocation='nfn,nfn'
+												ScrollExtent='0,3'
+												Size='0,3'
+												Visible='false'
+											/>
+											<Page
+												AbsorbsInput='false'
+												GetsInput='false'
+												Location='0,0'
+												MaximumSize='2,16384'
+												Name='ch'
+												PackLocation='nfn,nfn'
+												ScrollExtent='0,3'
+												Size='0,3'
+												Visible='false'
+											/>
+											<Page
+												AbsorbsInput='false'
+												GetsInput='false'
+												Location='0,0'
+												MaximumSize='1,16384'
+												Name='ok'
+												PackLocation='nfn,nfn'
+												ScrollExtent='0,3'
+												Size='0,3'
+												Visible='false'
+											/>
+											<Page
+												AbsorbsInput='false'
+												GetsInput='false'
+												Location='0,0'
+												MaximumSize='1,16384'
+												Name='new'
+												PackLocation='nfn,nfn'
+												ScrollExtent='0,3'
+												Size='0,3'
+												Visible='false'
+											/>
+											<Page
+												AbsorbsInput='false'
+												GetsInput='false'
+												Location='0,0'
+												Name='want'
+												PackLocation='nfn,nfn'
+												ScrollExtent='0,3'
+												Size='0,3'
+												Visible='false'
+											/>
+											<Page
+												AbsorbsInput='false'
+												GetsInput='false'
+												Location='0,0'
+												Name='goal'
+												PackLocation='nfn,nfn'
+												ScrollExtent='0,3'
+												Size='0,3'
+												Visible='false'
+											/>
+											<Page
+												AbsorbsInput='false'
+												GetsInput='false'
+												Location='0,0'
+												Name='full'
+												PackLocation='nfn,nfn'
+												ScrollExtent='0,3'
+												Size='0,3'
+												Visible='false'
+											/>
+											<Page
+												AbsorbsInput='false'
+												GetsInput='false'
+												Location='0,0'
+												MaximumSize='30,16384'
+												Name='gap'
+												PackLocation='nfn,nfn'
+												ScrollExtent='0,3'
+												Size='0,3'
+												Visible='false'
+											/>
+											<Page
+												AbsorbsInput='false'
+												GetsInput='false'
+												Location='0,0'
+												Name='x'
+												PackLocation='nfn,nfn'
+												ScrollExtent='0,3'
+												Size='0,3'
+												Visible='false'
+											/>
+											<Page
+												AbsorbsInput='false'
+												GetsInput='false'
+												Location='0,0'
+												Name='c'
+												PackLocation='nfn,nfn'
+												ScrollExtent='0,3'
+												Size='0,3'
+												Visible='false'
+											/>
+											<Page
+												AbsorbsInput='false'
+												GetsInput='false'
+												Location='0,0'
+												Name='d'
+												PackLocation='nfn,nfn'
+												ScrollExtent='0,3'
+												Size='0,3'
+												Visible='false'
+											/>
+											<Page
+												AbsorbsInput='false'
+												GetsInput='false'
+												Location='0,0'
+												MaximumSize='1,16384'
+												Name='on'
+												PackLocation='nfn,nfn'
+												ScrollExtent='0,3'
+												Size='0,3'
+												Visible='false'
+											/>
+											<Ellipse
+												AbsorbsInput='false'
+												Color='#FFFFFF'
+												GetsInput='false'
+												InnerRadiusColor='#FFFFFF'
+												Location='0,0'
+												Name='reg'
+												ScrollExtent='8,8'
+												Size='8,8'
+												Thickness='1.00'
+												Visible='false'
+											/>
+										</Page>
+									</Page>
+					</Page>
+					<Page
+						AbsorbsInput='false'
+						GetsInput='false'
+						Location='0,0'
+						Name='WeaponGauge'
+						PackLocation='cfc,cfc'
+						PackSize='a,a'
+						ScrollExtent='560,560'
+						Size='560,560'
+					>
+						<Data
+							ArcGauge='arcs.gauge'
+							ArcGaugeOverdrive='arcs.overdrive'
+							ArcTick='arcs.tick'
+							Name='CodeData'
+							Text='text'
+						/>
+						<Text
+							AbsorbsInput='false'
+							DropShadowDepth='1,1'
+							Font='bold_13'
+							GetsInput='false'
+							Location='348,356'
+							Name='text'
+							ScrollExtent='56,16'
+							Size='56,16'
+							TextAlignment='Left'
+							TextColor='#FF2D2D'
+						/>
+									<Page
+										AbsorbsInput='false'
+										GetsInput='false'
+										Location='0,0'
+										Name='arcs'
+										PackLocation='cfc,cfc'
+										PackSize='a,a'
+										ScrollExtent='560,560'
+										Size='560,560'
+									>
+										<Ellipse
+											AbsorbsInput='false'
+											ArcBegin='1.17'
+											ArcEnd='1.19'
+											CircleSegments='48'
+											Color='#FFFFFF'
+											GetsInput='false'
+											InnerRadiusColor='#FFFFFF'
+											Location='185,185'
+											Name='tick'
+											ScrollExtent='190,190'
+											Size='190,190'
+											SourceResource='_grk_ui_holo_arcs_cap_tick'
+											Thickness='16.00'
+											ThicknessOuter='0.00'
+											Visible='false'
+										/>
+										<Image
+											AbsorbsInput='false'
+											Color='#FFFFFF'
+											GetsInput='false'
+											Location='301,236'
+											Name='cover'
+											ScrollExtent='80,144'
+											Size='80,144'
+											SourceRect='284,254,424,506'
+											SourceResource='_grk_ui_holo_arcs'
+										/>
+										<Image
+											AbsorbsInput='false'
+											Color='#FFFFFF'
+											GetsInput='false'
+											Location='349,240'
+											Name='odend'
+											ScrollExtent='20,12'
+											Size='20,12'
+											SourceRect='426,111,461,132'
+											SourceResource='_grk_ui_holo_arcs'
+											Visible='false'
+										/>
+										<Image
+											AbsorbsInput='false'
+											Color='#FFFFFF'
+											GetsInput='false'
+											Location='305,352'
+											Name='footend'
+											ScrollExtent='12,20'
+											Size='12,20'
+											SourceRect='426,74,447,109'
+											SourceResource='_grk_ui_holo_arcs'
+										/>
+										<Ellipse
+											AbsorbsInput='false'
+											ArcBegin='1.19'
+											ArcEnd='0.94'
+											CircleSegments='144'
+											Color='#FFFFFF'
+											GetsInput='false'
+											InnerRadiusColor='#FFFFFF'
+											Location='182,182'
+											Name='overdrive'
+											OnHide='parent.odcap.visible=false
+parent.odend.visible=false'
+											OnShow='parent.odcap.visible=true
+parent.odend.visible=true'
+											ScrollExtent='196,196'
+											Size='196,196'
+											SourceResource='_grk_ui_holo_arcs_cap_over'
+											Thickness='21.50'
+											ThicknessOuter='0.50'
+											Visible='false'
+										/>
+										<Ellipse
+											AbsorbsInput='false'
+											ArcBegin='0.95'
+											ArcEnd='0.94'
+											CircleSegments='144'
+											Color='#FFFFFF'
+											GetsInput='false'
+											InnerRadiusColor='#FFFFFF'
+											Location='182,182'
+											Name='odcap'
+											ScrollExtent='196,196'
+											Size='196,196'
+											SourceResource='_grk_ui_holo_arcs_cap_over'
+											Thickness='21.50'
+											ThicknessOuter='0.50'
+											Visible='false'
+										/>
+										<Ellipse
+											AbsorbsInput='false'
+											ArcBegin='1.19'
+											ArcEnd='0.94'
+											CircleSegments='144'
+											Color='#FFFFFF'
+											GetsInput='false'
+											InnerRadiusColor='#FFFFFF'
+											Location='182,182'
+											Name='gauge'
+											ScrollExtent='196,196'
+											Size='196,196'
+											SourceResource='_grk_ui_holo_arcs_cap'
+											Thickness='21.50'
+											ThicknessOuter='0.50'
+										/>
+										<Ellipse
+											AbsorbsInput='false'
+											ArcBegin='1.19'
+											ArcEnd='1.18'
+											CircleSegments='144'
+											Color='#FFFFFF'
+											GetsInput='false'
+											InnerRadiusColor='#FFFFFF'
+											Location='182,182'
+											Name='foot'
+											ScrollExtent='196,196'
+											Size='196,196'
+											SourceResource='_grk_ui_holo_arcs_cap'
+											Thickness='21.50'
+											ThicknessOuter='0.50'
+										/>
+										<Image
+											AbsorbsInput='false'
+											Color='#FFFFFF'
+											GetsInput='false'
+											Location='301,236'
+											Name='plate'
+											ScrollExtent='80,144'
+											Size='80,144'
+											SourceRect='284,0,424,252'
+											SourceResource='_grk_ui_holo_arcs'
+										/>
+									</Page>
+					</Page>
+				</Page>
+			<Page
+				AbsorbsInput='false'
+				GetsInput='false'
+				Location='0,0'
+				Name='StatusBars'
+				PackLocation='cfc,cfc'
+				PackSize='f,f'
+				ScrollExtent='560,560'
+				Size='560,560'
+			>
+				<Image
+					AbsorbsInput='false'
+					Color='#FFFFFF'
+					GetsInput='false'
+					Location='81,236'
+					Name='ringCover'
+					ScrollExtent='88,88'
+					Size='88,88'
+					SourceRect='156,0,310,154'
+					SourceResource='_grk_ui_holo_rings'
+				/>
+				<Image
+					AbsorbsInput='false'
+					Color='#FFFFFF'
+					GetsInput='false'
+					Location='81,272'
+					Name='shieldFront_end'
+					ScrollExtent='88,16'
+					Size='88,16'
+					SourceRect='0,156,154,184'
+					SourceResource='_grk_ui_holo_rings'
+					Visible='false'
+				/>
+				<Image
+					AbsorbsInput='false'
+					Color='#FFFFFF'
+					GetsInput='false'
+					Location='81,272'
+					Name='shieldBack_end'
+					ScrollExtent='88,16'
+					Size='88,16'
+					SourceRect='156,156,310,184'
+					SourceResource='_grk_ui_holo_rings'
+					Visible='false'
+				/>
+				<Image
+					AbsorbsInput='false'
+					Color='#FFFFFF'
+					GetsInput='false'
+					Location='81,272'
+					Name='armorFront_end'
+					ScrollExtent='88,16'
+					Size='88,16'
+					SourceRect='0,186,154,214'
+					SourceResource='_grk_ui_holo_rings'
+					Visible='false'
+				/>
+				<Image
+					AbsorbsInput='false'
+					Color='#FFFFFF'
+					GetsInput='false'
+					Location='81,272'
+					Name='armorBack_end'
+					ScrollExtent='88,16'
+					Size='88,16'
+					SourceRect='156,186,310,214'
+					SourceResource='_grk_ui_holo_rings'
+					Visible='false'
+				/>
+				<Ellipse
+					AbsorbsInput='false'
+					ArcBegin='0.50'
+					ArcEnd='0.75'
+					CircleSegments='144'
+					Color='#FFFFFF'
+					GetsInput='false'
+					InnerRadiusColor='#FFFFFF'
+					Location='86,241'
+					Name='shieldFront_l'
+					OnHide='parent.shieldFront_end.visible=false'
+					OnShow='parent.shieldFront_end.visible=true'
+					ScrollExtent='78,72'
+					Size='78,72'
+					SourceResource='_grk_ui_holo_rings_shield'
+					Thickness='16.29'
+					ThicknessOuter='0.57'
+					Visible='false'
+				/>
+				<Ellipse
+					AbsorbsInput='false'
+					ArcBegin='1.00'
+					ArcEnd='0.75'
+					CircleSegments='144'
+					Color='#FFFFFF'
+					GetsInput='false'
+					InnerRadiusColor='#FFFFFF'
+					Location='86,241'
+					Name='shieldFront_r'
+					ScrollExtent='78,72'
+					Size='78,72'
+					SourceResource='_grk_ui_holo_rings_shield'
+					Thickness='16.29'
+					ThicknessOuter='0.57'
+					Visible='false'
+				/>
+				<Ellipse
+					AbsorbsInput='false'
+					ArcBegin='0.50'
+					ArcEnd='0.25'
+					CircleSegments='144'
+					Color='#FFFFFF'
+					GetsInput='false'
+					InnerRadiusColor='#FFFFFF'
+					Location='86,247'
+					Name='shieldBack_l'
+					OnHide='parent.shieldBack_end.visible=false'
+					OnShow='parent.shieldBack_end.visible=true'
+					ScrollExtent='78,72'
+					Size='78,72'
+					SourceResource='_grk_ui_holo_rings_shield'
+					Thickness='16.29'
+					ThicknessOuter='0.57'
+					Visible='false'
+				/>
+				<Ellipse
+					AbsorbsInput='false'
+					ArcBegin='0.00'
+					ArcEnd='0.25'
+					CircleSegments='144'
+					Color='#FFFFFF'
+					GetsInput='false'
+					InnerRadiusColor='#FFFFFF'
+					Location='86,247'
+					Name='shieldBack_r'
+					ScrollExtent='78,72'
+					Size='78,72'
+					SourceResource='_grk_ui_holo_rings_shield'
+					Thickness='16.29'
+					ThicknessOuter='0.57'
+					Visible='false'
+				/>
+				<Ellipse
+					AbsorbsInput='false'
+					ArcBegin='0.50'
+					ArcEnd='0.75'
+					CircleSegments='144'
+					Color='#FFFFFF'
+					GetsInput='false'
+					InnerRadiusColor='#FFFFFF'
+					Location='100,255'
+					Name='armorFront_l'
+					OnHide='parent.armorFront_end.visible=false'
+					OnShow='parent.armorFront_end.visible=true'
+					ScrollExtent='50,44'
+					Size='50,44'
+					SourceResource='_grk_ui_holo_rings_armor'
+					Thickness='14.29'
+					ThicknessOuter='0.86'
+					Visible='false'
+				/>
+				<Ellipse
+					AbsorbsInput='false'
+					ArcBegin='1.00'
+					ArcEnd='0.75'
+					CircleSegments='144'
+					Color='#FFFFFF'
+					GetsInput='false'
+					InnerRadiusColor='#FFFFFF'
+					Location='100,255'
+					Name='armorFront_r'
+					ScrollExtent='50,44'
+					Size='50,44'
+					SourceResource='_grk_ui_holo_rings_armor'
+					Thickness='14.29'
+					ThicknessOuter='0.86'
+					Visible='false'
+				/>
+				<Ellipse
+					AbsorbsInput='false'
+					ArcBegin='0.50'
+					ArcEnd='0.25'
+					CircleSegments='144'
+					Color='#FFFFFF'
+					GetsInput='false'
+					InnerRadiusColor='#FFFFFF'
+					Location='100,261'
+					Name='armorBack_l'
+					OnHide='parent.armorBack_end.visible=false'
+					OnShow='parent.armorBack_end.visible=true'
+					ScrollExtent='50,44'
+					Size='50,44'
+					SourceResource='_grk_ui_holo_rings_armor'
+					Thickness='14.29'
+					ThicknessOuter='0.86'
+					Visible='false'
+				/>
+				<Ellipse
+					AbsorbsInput='false'
+					ArcBegin='0.00'
+					ArcEnd='0.25'
+					CircleSegments='144'
+					Color='#FFFFFF'
+					GetsInput='false'
+					InnerRadiusColor='#FFFFFF'
+					Location='100,261'
+					Name='armorBack_r'
+					ScrollExtent='50,44'
+					Size='50,44'
+					SourceResource='_grk_ui_holo_rings_armor'
+					Thickness='14.29'
+					ThicknessOuter='0.86'
+					Visible='false'
+				/>
+				<Image
+					AbsorbsInput='false'
+					Color='#FFFFFF'
+					GetsInput='false'
+					Location='81,236'
+					Name='ringPlate'
+					ScrollExtent='88,88'
+					Size='88,88'
+					SourceRect='0,0,154,154'
+					SourceResource='_grk_ui_holo_rings'
+				/>
+			</Page>
+		</Page>
